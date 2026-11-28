@@ -58,6 +58,16 @@ struct CardNewsState {
 final class PromptStore {
     static let skills: [Skill] = [
         Skill(
+            id: "motion-design-review",
+            category: "调交互",
+            stage: "调交互",
+            icon: "🎞️",
+            title: "动效方案评审（节奏/反馈）",
+            command: "$motion-design",
+            detail: "评审时长、缓动、状态与减少动态效果",
+            prompt: "请使用 $motion-design，先确认本机已有 Skill 入口，对我提供的动效代码或方案做评审。按目标情绪、品牌风格、时长、缓动、状态反馈、编排和减少动态效果逐项指出问题，并给出最小修改建议。以现有设计规范和可访问性为准，不机械添加三层动效、晃动或粒子；关键状态必须有文字或图标反馈。没有实际浏览器或设备验证时，明确只完成方案评审，不声称效果或性能已通过。不修改项目，不安装依赖，不连接 Creator MCP 或其他外部服务。"
+        ),
+        Skill(
             id: "i-synthesize",
             category: "想清楚",
             stage: "开始前",
